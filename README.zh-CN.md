@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-> [网页版](https://www.meritpetition.com/?utm_source=github&utm_medium=readme)，无需 API key。
+> 网页版，无需 API key：[www.meritpetition.com](https://www.meritpetition.com/?utm_source=github&utm_medium=readme)
 
 给它一个 Google Scholar 主页，它会整理出：
 

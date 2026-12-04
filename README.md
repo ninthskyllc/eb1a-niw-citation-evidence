@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md)
 
-> [Hosted version](https://www.meritpetition.com/?utm_source=github&utm_medium=readme) with no API key required.
+> Hosted version with no API key required: [www.meritpetition.com](https://www.meritpetition.com/?utm_source=github&utm_medium=readme)
 
 Give it a Google Scholar profile, and it finds:
 
