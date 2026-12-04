@@ -1,0 +1,20 @@
+{
+  "name": "scholar-citation-evidence",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Who cites a scholar, from where, and what they say: from a Google Scholar profile to tables and a citation map.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node collect.js",
+    "test": "node --test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.3"
+  }
+}
