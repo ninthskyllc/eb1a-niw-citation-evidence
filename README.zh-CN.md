@@ -2,9 +2,7 @@
 
 [English](README.md)
 
-> **不想自己运行？可以直接用网页版：[meritpetition.com](https://www.meritpetition.com/?utm_source=github&utm_medium=readme)。** 粘贴你的 Google Scholar 主页链接，大约五分钟就能免费整理出同样的证据，不需要任何密钥，还会据此起草 EB-1A 或 NIW 申请信。
->
-> 这个工具由 Merit 团队开发，网页版也是我们做的。想自己运行的学者，用这里的版本就好。
+> [网页版](https://www.meritpetition.com/?utm_source=github&utm_medium=readme)，无需 API key。
 
 给它一个 Google Scholar 主页，它会整理出：
 

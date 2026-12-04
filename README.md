@@ -2,9 +2,7 @@
 
 [简体中文](README.zh-CN.md)
 
-> **There is a hosted version: [meritpetition.com](https://www.meritpetition.com/?utm_source=github&utm_medium=readme).** Paste your Google Scholar link and it gathers the same evidence for free, with no keys, in about five minutes. It also drafts your EB-1A or NIW petition letter from it.
->
-> This tool is made by Merit, the same people. It is for anyone who would rather run it themselves.
+> [Hosted version](https://www.meritpetition.com/?utm_source=github&utm_medium=readme) with no API key required.
 
 Give it a Google Scholar profile, and it finds:
 
