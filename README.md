@@ -1,4 +1,4 @@
-# Scholar citation evidence
+# EB-1A / NIW citation evidence
 
 [简体中文](README.zh-CN.md)
 
